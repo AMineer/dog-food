@@ -17,4 +17,4 @@ configMapGenerator:
 # CI rewrites newTag on every build
 images:
   - name: ghcr.io/amineer/dog-food
-    newTag: 9fb737c
+    newTag: 2c82e43
